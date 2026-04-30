@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "898039691188",
+    "project_id": "safeher-app-angel",
+    "storage_bucket": "safeher-app-angel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:898039691188:android:01e9383798a32ff0c1a4e1",
+        "android_client_info": {
+          "package_name": "com.example.safeher_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCN2Ev1YkZm4-iicLyRe5o6SpHnzDm5aRQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
